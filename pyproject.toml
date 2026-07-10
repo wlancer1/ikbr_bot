@@ -1,0 +1,23 @@
+[project]
+name = "ibkr-bot"
+version = "0.1.0"
+description = "Weekly US stock trend-following bot for IBKR"
+requires-python = ">=3.9"
+dependencies = [
+  "ib_insync>=0.9.86",
+  "backtrader>=1.9.78.123",
+  "pandas>=1.5",
+  "numpy>=1.23",
+  "loguru>=0.7",
+  "pydantic>=2.7",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[project.scripts]
+ibkr-bot-backtest = "ibkr_bot.backtest.run_backtest:main"
+ibkr-bot-report = "ibkr_bot.backtest.run_report:main"
+ibkr-bot-check-ib = "ibkr_bot.live.check_connection:main"
+ibkr-bot-fetch-prices = "ibkr_bot.data.fetch_prices:main"
+ibkr-bot-dashboard = "ibkr_bot.web.server:main"
