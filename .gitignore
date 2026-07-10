@@ -1,1 +1,21 @@
 .env
+
+# Python local environment/cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Market/news/runtime cache data
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Generated reports
+reports/
+
+# Frontend dependencies/build cache
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
